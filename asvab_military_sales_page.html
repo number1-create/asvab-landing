@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASVAB Study Guide - No-BS Prep That Works</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', 'Arial', sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section - Military Style */
+        .hero {
+            background: linear-gradient(rgba(0, 31, 63, 0.95), rgba(0, 31, 63, 0.95)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23001F3F" width="1200" height="800"/></svg>');
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 6px solid #C19A6B;
+        }
+        
+        .hero h1 {
+            font-size: 2.8em;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            line-height: 1.2;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.8em;
+            margin-bottom: 25px;
+            color: #C19A6B;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+        
+        .hero .description {
+            font-size: 1.2em;
+            margin: 25px auto;
+            max-width: 800px;
+            line-height: 1.8;
+        }
+        
+        .cta-primary {
+            display: inline-block;
+            background: #C19A6B;
+            color: #001F3F;
+            padding: 22px 55px;
+            font-size: 1.3em;
+            font-weight: 900;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 30px;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 3px solid #C19A6B;
+        }
+        
+        .cta-primary:hover {
+            background: transparent;
+            color: #C19A6B;
+            transform: translateY(-2px);
+        }
+        
+        /* Rating Section */
+        .rating {
+            background: white;
+            padding: 35px;
+            text-align: center;
+            border-bottom: 3px solid #C19A6B;
+        }
+        
+        .stars {
+            font-size: 2em;
+            color: #C19A6B;
+            margin-bottom: 10px;
+            letter-spacing: 5px;
+        }
+        
+        .rating-text {
+            font-size: 1.15em;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        /* Truth Section (Problem) */
+        .truth {
+            background: #2c3e50;
+            color: white;
+            padding: 70px 20px;
+        }
+        
+        .truth h2 {
+            font-size: 2.5em;
+            color: #C19A6B;
+            margin-bottom: 40px;
+            font-weight: 900;
+            text-transform: uppercase;
+            text-align: center;
+        }
+        
+        .truth-content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.2em;
+            line-height: 2;
+        }
+        
+        .truth-content p {
+            margin-bottom: 25px;
+        }
+        
+        .stat-highlight {
+            font-size: 1.4em;
+            color: #C19A6B;
+            font-weight: 700;
+            display: block;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .truth-list {
+            margin: 30px 0;
+            padding-left: 0;
+        }
+        
+        .truth-item {
+            background: rgba(193, 154, 107, 0.15);
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid #C19A6B;
+            font-size: 1.15em;
+        }
+        
+        .truth-conclusion {
+            font-size: 1.3em;
+            text-align: center;
+            margin-top: 40px;
+            color: #C19A6B;
+            font-weight: 700;
+        }
+        
+        /* Solution Section */
+        .solution {
+            background: white;
+            padding: 70px 20px;
+        }
+        
+        .solution h2 {
+            font-size: 2.5em;
+            color: #001F3F;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+        
+        .solution-intro {
+            text-align: center;
+            font-size: 1.3em;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            line-height: 1.8;
+            color: #2c3e50;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            background: #f8f9fa;
+            color: #2c3e50;
+            padding: 35px;
+            border-left: 6px solid #001F3F;
+            transition: all 0.3s;
+        }
+        
+        .feature-card:hover {
+            border-left-color: #C19A6B;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            color: #001F3F;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            font-weight: 700;
+            color: #001F3F;
+        }
+        
+        .feature-card p {
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            background: #f8f9fa;
+            padding: 70px 20px;
+        }
+        
+        .testimonials h2 {
+            font-size: 2.5em;
+            color: #001F3F;
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-left: 5px solid #C19A6B;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+        }
+        
+        .testimonial-stars {
+            color: #C19A6B;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-text {
+            font-size: 1.05em;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+            color: #2c3e50;
+        }
+        
+        .testimonial-author {
+            font-weight: 700;
+            color: #001F3F;
+        }
+        
+        /* Bonuses Section */
+        .bonuses {
+            background: #001F3F;
+            color: white;
+            padding: 70px 20px;
+        }
+        
+        .bonuses h2 {
+            font-size: 2.5em;
+            color: #C19A6B;
+            margin-bottom: 30px;
+            font-weight: 900;
+            text-transform: uppercase;
+            text-align: center;
+        }
+        
+        .bonuses-intro {
+            text-align: center;
+            font-size: 1.2em;
+            max-width: 800px;
+            margin: 0 auto 50px;
+        }
+        
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .bonus-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 35px;
+            border: 2px solid #C19A6B;
+        }
+        
+        .bonus-number {
+            font-size: 2em;
+            color: #C19A6B;
+            margin-bottom: 15px;
+            font-weight: 900;
+        }
+        
+        .bonus-card h3 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .bonus-card p {
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        
+        /* Guarantee Section */
+        .guarantee {
+            background: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+        
+        .guarantee h2 {
+            font-size: 2.5em;
+            color: #001F3F;
+            margin-bottom: 30px;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+        
+        .guarantee-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2em;
+            line-height: 1.9;
+            color: #2c3e50;
+        }
+        
+        .guarantee-badge {
+            font-size: 4em;
+            margin: 25px 0;
+            color: #C19A6B;
+        }
+        
+        /* Final CTA Section */
+        .final-cta {
+            background: #2c3e50;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .final-cta h2 {
+            font-size: 2.8em;
+            margin-bottom: 30px;
+            font-weight: 900;
+            text-transform: uppercase;
+            line-height: 1.3;
+        }
+        
+        .final-cta .choice-text {
+            font-size: 1.3em;
+            margin: 30px auto;
+            max-width: 800px;
+            line-height: 1.8;
+        }
+        
+        .choices {
+            max-width: 700px;
+            margin: 40px auto;
+            text-align: left;
+        }
+        
+        .choice-item {
+            font-size: 1.2em;
+            padding: 15px;
+            margin: 15px 0;
+            background: rgba(193, 154, 107, 0.15);
+            border-left: 5px solid #C19A6B;
+        }
+        
+        .final-question {
+            font-size: 1.4em;
+            color: #C19A6B;
+            margin: 40px 0;
+            font-weight: 700;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.3em;
+            }
+            
+            .truth h2,
+            .solution h2,
+            .bonuses h2,
+            .guarantee h2,
+            .final-cta h2,
+            .testimonials h2 {
+                font-size: 1.8em;
+            }
+            
+            .features,
+            .bonus-grid,
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h1>THE ASVAB ISN'T GOING TO WAIT FOR YOU</h1>
+            <p class="subtitle">4,000+ Questions. 50 Full Tests. Zero Excuses.</p>
+            <p class="description">
+                This is the most complete ASVAB prep system used by thousands of recruits 
+                who scored 70+ on their first attempt.<br><br>
+                <strong>No fluff. No gimmicks. Just proven strategies from veterans 
+                who've been exactly where you are now.</strong>
+            </p>
+            <a href="https://www.amazon.com/ASVAB-Study-Guide-Full-Length-Test-Taking/dp/B0DVR18LRG" class="cta-primary">GET THE GUIDE</a>
+        </div>
+    </section>
+
+    <!-- RATING SECTION -->
+    <section class="rating">
+        <div class="stars">★ ★ ★ ★ ★</div>
+        <p class="rating-text">4.8/5 | 309 Reviews from Recruits Who Made It</p>
+    </section>
+
+    <!-- TRUTH SECTION (PROBLEM) -->
+    <section class="truth">
+        <div class="container">
+            <h2>HERE'S THE HARD TRUTH</h2>
+            <div class="truth-content">
+                <span class="stat-highlight">70% of people who take the ASVAB score below 50.</span>
+                
+                <p>That means 7 out of 10 recruits DON'T qualify for their dream MOS.</p>
+                
+                <p><strong>Why? Because they:</strong></p>
+                
+                <div class="truth-list">
+                    <div class="truth-item">Used outdated prep books from 2015</div>
+                    <div class="truth-item">Crammed the night before</div>
+                    <div class="truth-item">Had no clue what topics actually matter</div>
+                    <div class="truth-item">Walked in hoping for the best</div>
+                </div>
+                
+                <p class="truth-conclusion">Hope isn't a strategy.</p>
+                
+                <p style="margin-top: 40px;">
+                    You're competing against thousands of other recruits for limited spots. 
+                    A low AFQT score doesn't just hurt—it closes doors permanently.
+                </p>
+                
+                <p>
+                    The MEPS recruiter won't feel sorry for you.<br>
+                    The test won't give you a second chance on test day.<br>
+                    And your dream of serving in the Air Force, Marines, or Navy won't wait 
+                    while you "figure it out."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTION SECTION -->
+    <section class="solution">
+        <div class="container">
+            <h2>HERE'S WHAT ACTUALLY WORKS</h2>
+            <p class="solution-intro">
+                This isn't a magic pill. It's a battle plan.<br>
+                <strong>You put in the work. We give you the tools.</strong>
+            </p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>4,000+ Practice Questions</h3>
+                    <p>Questions that mirror the real test. Not random filler. Every question is designed to prepare you for what you'll actually see on exam day.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>50 Full-Length Practice Exams</h3>
+                    <p>Not 5. Not 10. FIFTY complete tests. Build the stamina and confidence you need to crush it when it counts.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Diagnostic Tests That Show You EXACTLY Where You're Weak</h3>
+                    <p>Stop wasting time on what you already know. Focus your energy where it matters most.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Step-by-Step Explanations</h3>
+                    <p>Not just "the answer is C." You'll understand WHY it's C, so you can apply the same logic to any question.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎖️</div>
+                    <h3>Test-Taking Tactics from Veterans Who Scored 90+</h3>
+                    <p>Learn from people who've been in your shoes and came out on top. Real strategies, not theory.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Online Practice Simulator</h3>
+                    <p>Study anywhere. Track your progress. See your weak points in real-time. It's like having a tutor in your pocket.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>RECRUITS WHO USED THIS SYSTEM</h2>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Scored 82. Got my #1 MOS choice. This guide delivered what it promised. 
+                        The practice tests were harder than the real thing, which made exam day easy."
+                    </p>
+                    <p class="testimonial-author">— Chris M., U.S. Army</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "I failed my first ASVAB with a 38. Used this book for 3 weeks and scored 71 
+                        on my retake. Now I'm heading to Navy A-School for IT."
+                    </p>
+                    <p class="testimonial-author">— Marcus T., U.S. Navy</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Most comprehensive ASVAB prep available. The explanations are clear, 
+                        the practice tests are realistic, and the online simulator is a game-changer."
+                    </p>
+                    <p class="testimonial-author">— Jake R., U.S. Air Force</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BONUSES SECTION -->
+    <section class="bonuses">
+        <div class="container">
+            <h2>INCLUDED AT NO EXTRA COST</h2>
+            <p class="bonuses-intro">
+                Everything you need to dominate the ASVAB. No upsells. No hidden fees.
+            </p>
+            
+            <div class="bonus-grid">
+                <div class="bonus-card">
+                    <div class="bonus-number">BONUS #1</div>
+                    <h3>Weekly Full-Length Tests (PDF)</h3>
+                    <p>Track your progress week by week. See your scores improve in real-time as you build momentum toward test day.</p>
+                </div>
+                
+                <div class="bonus-card">
+                    <div class="bonus-number">BONUS #2</div>
+                    <h3>Dedicated ASVAB Prep App</h3>
+                    <p>Study on the bus, during lunch, or before bed. Your progress syncs across all devices automatically.</p>
+                </div>
+                
+                <div class="bonus-card">
+                    <div class="bonus-number">BONUS #3</div>
+                    <h3>First-Attempt Success Strategies (PDF)</h3>
+                    <p>Proven tactics to maximize your score the first time. Learn what works from people who've already done it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUARANTEE SECTION -->
+    <section class="guarantee">
+        <div class="container">
+            <h2>WE'RE IN THIS WITH YOU</h2>
+            <div class="guarantee-badge">✓</div>
+            <div class="guarantee-content">
+                <p>
+                    We're not here to take your money and disappear. This system works because 
+                    thousands of recruits have used it to score 70+ on their first attempt.
+                </p>
+                <p style="margin-top: 25px;">
+                    <strong>Follow the program. Put in the work. You WILL see results.</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA SECTION -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>YOUR MEPS DATE IS COMING</h2>
+            
+            <p class="choice-text">
+                Every day you delay is one less day to prepare.<br>
+                You've got two choices:
+            </p>
+            
+            <div class="choices">
+                <div class="choice-item">1. Keep procrastinating and hope you get lucky</div>
+                <div class="choice-item">2. Start preparing today with a system that works</div>
+            </div>
+            
+            <p class="final-question">Which one gets you into the military?</p>
+            
+            <a href="https://www.amazon.com/ASVAB-Study-Guide-Full-Length-Test-Taking/dp/B0DVR18LRG" class="cta-primary" style="font-size: 1.4em;">GET THE STUDY GUIDE NOW</a>
+            
+            <p style="margin-top: 40px; font-size: 1.1em;">
+                ★★★★★ 4.8/5 | 309 Reviews<br>
+                <em>"Scored 82. Got my #1 MOS choice. This guide delivered." — Chris M.</em>
+            </p>
+        </div>
+    </section>
+
+</body>
+</html>
